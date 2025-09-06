@@ -1,0 +1,213 @@
+<!--
+* Copyright 2020 Adobe. All rights reserved.
+* This file is licensed to you under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License. You may obtain a copy
+* of the License at http://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software distributed under
+* the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR REPRESENTATIONS
+* OF ANY KIND, either express or implied. See the License for the specific language
+* governing permissions and limitations under the License.
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="UTF-8"/>
+  <meta property="content-language" content="en-us"/>
+  <title>Lexus | Experience Amazing</title>
+  <script defer="defer" type="text/javascript" src="https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/rum-standalone.js" data-routing="env=prod,tier=publish,ams=Toyota Motor North America (ES)"></script>
+<link rel="canonical" href="https://www.lexus.com"/>
+  <meta name="keywords" content="Lexus vehicles, luxury cars, Lexus RX, Lexus IS, Lexus NX, hybrids, luxury hybrids, sedans, sports cars, future cars, midsize vehicles, midsize cars, performance cars"/>
+  <meta name="description" content="Welcome to Lexus; official site. Explore the line of Lexus luxury sedans, SUVs, hybrids, performance cars and accessories, or find a Lexus dealer near you."/>
+  <meta name="template" content="react-page"/>
+  <meta name="robots" content="index,follow"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Lexus | Experience Amazing"/>
+  <meta property="og:url" content="https://www.lexus.com"/>
+  <meta property="og:image" content="https://tmna.aemassets.toyota.com/is/image/toyota/lexus/images/brand/Lexus_logo_4E4ABD922583A135140CD1AC3C6CAFF83B074DF4-864x600.jpg?wid=680&amp;hei=452"/>
+  <meta property="og:description" content="Welcome to Lexus; official site. Explore the line of Lexus luxury sedans, SUVs, hybrids, performance cars and accessories, or find a Lexus dealer near you."/>
+  
+  
+
+  
+
+
+<meta name="msapplication-TileColor" content="#ffffff"/>
+<meta name="msapplication-config" content="/content/dam/lexus/meta/browserconfig.xml"/>
+<meta name="theme-color" content="#ffffff"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/content/dam/lexus/meta/apple-touch-icon.png"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/content/dam/lexus/meta/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/content/dam/lexus/meta/favicon-16x16.png"/>
+<link rel="mask-icon" href="/content/dam/lexus/meta/safari-pinned-tab.svg" color="#000000"/>
+<link rel="shortcut icon" href="/content/dam/lexus/meta/favicon.ico"/>
+
+
+  
+  
+    
+    
+
+    
+
+    
+    
+    
+
+  
+  
+    <script>
+      window._dL = {
+        "pageConfig": {
+          "target": {
+            ...("false" == "true" ? {} : {"at_property": "133979c8-a962-fb80-21ae-46b98cd6fda5"}),
+            "paths": {
+              "at": "/content/dam/global_files/scripts/adobe_target/version-2-11-4/at.js",
+              "atConfig": "/content/dam/global_files/scripts/adobe_target/config/targetConfig_lcom.js",
+              "visitor": "/content/dam/global_files/scripts/adobe_visitorid/version-5-5-0/visitorapi.min.js",
+              "visitorTMNA": "/content/dam/global_files/scripts/adobe_visitorid/config/visitorapi_tmna.js"
+            },
+            "targetMode": "async",
+            "sync": "false",
+            "bodyHidingEnabled": "false"
+          }
+        }
+      }
+    </script>
+    
+  
+
+</head>
+
+  <body class="page basicpage">
+    
+    
+      
+
+
+
+      
+<div id="page">
+  
+</div>
+
+      
+    
+    
+
+
+    
+<link rel="stylesheet" href="/etc.clientlibs/lexus/components/core/content/container/v1/container/clientlibs/site.min.2a6e83bfeea337c34c6d26e7eeb402c1.css" type="text/css">
+<link rel="stylesheet" href="/etc.clientlibs/lexus/components/container/clientlibs/site.min.62c0e7e40d33d79f96589e6454a05f0d.css" type="text/css">
+<link rel="stylesheet" href="/etc.clientlibs/lexus/clientlibs/lexus-react.min.f790e31e262cc129f0c0c7a0acb09076.css" type="text/css">
+
+
+
+
+
+<div>
+    <script src="/content/dam/lexus/analytics/index.js"></script>
+    <script type="text/javascript">
+        window.LEXUS = window.LEXUS || {};
+        window.LEXUS.config = {
+          REACT_APP_SCROLL_PADDING: `noSelection`,
+          REACT_APP_HANDRAISER_ENDPOINT: `https:\/\/www.lexus.com\/handraiser`,
+          REACT_APP_LEADS_ENDPOINT: `https:\/\/www.lexus.com\/leads`,
+          REACT_APP_ETCC_ENDPOINT: `https:\/\/www.lexus.com\/v1\/notification\/email`,
+          REACT_APP_ENSIGHTEN_URL: `https:\/\/nexus.toyota.com\/toyotanational\/l\u002Dcom\u002Dp\/Bootstrap.js`,
+          REACT_APP_ENSIGHTEN_URL_IFRAME: `https://nexus.toyota.com/toyotanational/v-synd-p/Bootstrap.js`,
+          REACT_APP_LEGACY_ENSIGHTEN_URL: `https:\/\/nexus.toyota.com\/toyotanational\/l\u002Dcom\u002Dp\/Bootstrap.js`,
+          REACT_APP_GOOGLE_MAP_KEY: `AIzaSyCxAWnukaS4_TiQLtTQQ8JjfGTCjHixtuY`,
+          REACT_APP_LEXUS_SHARE: `https:\/\/www.lexus.com\/lexus\u002Dshare\/js\/tracking_omn`,
+          REACT_APP_OFFERS_API_BASE: `\/rest\/lexus\/`,
+          REACT_APP_DEALERS_API_BASE: `\/rest\/lexus\/dealers`,
+          REACT_APP_COLLISION_CENTERS_API_BASE: `/rest/lexus/collision-centers?dealerCode=`,
+          REACT_APP_DISCLAIMERS_API_BASE: `\/rest\/lexus\/disclaimers`,
+          REACT_APP_SALESFORCE_ENDPOINT: `https:\/\/toyotamexico.my.salesforce.com\/services\/apexrest\/`,
+          REACT_APP_SALESFORCE_OAUTH_ENDPOINT: `\/rest\/lexus\/oauth\/salesforce`,
+          REACT_APP_TOM_TOM_API_KEY: `V8OekGZK77tbbkxxIrm4NPMFm15CNcYJ`,
+          REACT_APP_TEAMMATE_MAP_TILES_ENDPOINT: `https:\/\/a.api.geoserver.lexus.com\/lexus\u002Dwms`,
+          REACT_APP_EOS_ENDPOINT: `https:\/\/eos.prod.toyota.com`,
+          REACT_APP_EOS_OAUTH_API_ENDPOINT: `https://oauth.orc.lexus.com/eos`,
+          REACT_APP_EOS_CLOUDFRONT_ENDPOINT: `https://www.lexus.com`,
+          REACT_APP_EOS_V2_VEHICLE_HEALTH_ENDPOINT: `https://vehicle-health.orc.lexus.com`,
+          REACT_APP_EOS_V2_VEHICLE_INFO_ENDPOINT: `https://vehicle-info.orc.lexus.com`,
+          REACT_APP_EOS_V2_VEHICLE_MAINTENANCE_ENDPOINT: `https://vehicle-maintenance.orc.lexus.com`,
+          REACT_APP_EOS_V2_VEHICLE_MANAGEMENT_ENDPOINT: `https://vehicle-management.orc.lexus.com`,
+          REACT_APP_EOS_V2_VEHICLE_SUBSCRIPTION_ENDPOINT: `https://vehicle-subscription.orc.lexus.com`,
+          REACT_APP_EOS_V2_SERVICE_MANAGEMENT_ENDPOINT: `https://sh-management.orc.lexus.com`,
+          REACT_APP_DCS_CLIENT: `LCOM`,
+          REACT_APP_DCS3_ENDPOINT: `https:\/\/dcs3.orc.lexus.com`,
+          REACT_APP_DCS_ENDPOINT: `https:\/\/dcs3.orc.lexus.com\/v2`,
+          REACT_APP_DCS_V3_ENDPOINT: `https://dcs3.orc.lexus.com/v3`,
+          REACT_APP_RECAPTCHA_KEY: `6LeZ1mEeAAAAANe87-lrGofhboTE3rHBWYuPH-in`,
+          REACT_APP_GRAPHQL_ENDPOINT: `https:\/\/api.search\u002Dinventory.toyota.com\/graphql`,
+          REACT_APP_GRAPHQL_API_KEY: ``,
+          REACT_APP_WALDO_ENDPOINT: `https://www.lexus.com`,
+          REACT_APP_REFERRER_URL: `www.lexus.com`,
+          REACT_APP_DRIVERS_BASE_URL: `My-Lexus`,
+          REACT_APP_DRIVERS_VEHICLE_API_BASE: `/rest/lexusdrivers/vehicledata`,
+          REACT_APP_CHARGING_STATIONS_MAP_URL: `https://www.lexus.com/v1/stations/near-by`,
+          REACT_APP_BASE_IMAGE_LOCATION: `https://tmna.aemassets.toyota.com/is/image/toyota/`,
+          REACT_APP_SALESFORCE_SUPPORT_URL: `https://support.lexus.com`,
+          REACT_APP_ENV: `prod`,
+          REACT_APP_FORGEROCK_URL: `account.lexus.com`,
+          REACT_APP_DATADOG_ENV: ``,
+          REACT_APP_VAPI_ENDPOINT: `https://www.lexus.com/query/`,
+          REACT_APP_VCR_SERIES_ENDPOINT: `https://api.build.orc.lexus.com/series`,
+          REACT_APP_VCR_CONFIGURATIONS_ENDPOINT: `https://api.build.orc.lexus.com/configuration`,
+          REACT_APP_VCR_RECOMMENDATIONS_ENDPOINT: `https://api.build.orc.lexus.com/validate`,
+          REACT_APP_VCR_FEATURES_ENDPOINT: `https://api.build.orc.lexus.com/features`,
+          REACT_APP_DIGITALGARAGE_LOADER_SCRIPT: `https://cdn.dg.toyota.com/deploy/dg-loader/latest/dg-loader-app.min.js`,
+          REACT_APP_DIGITALGARAGE_UI_SCRIPT: `https://cdn.dg.toyota.com/deploy/dg-ui/latest/dg-auth.min.js`,
+          REACT_APP_DIGITALGARAGE_ENV: `prod`,
+          REACT_APP_SIT_AWS_CAPTCHA_URL: `https://bd5e20d74455.us-east-1.captcha-sdk.awswaf.com/bd5e20d74455/jsapi.js`,
+          REACT_APP_INVENTORY_API_BASE: `/rest/lexus/inventorySearch/cpo`,
+          REACT_APP_SCHEDULER_PREFETCH_ENDPOINT: `https://appointment.prod.dcps.toyota.com/info/v1/vehicle/schedule/prefetch`,
+          REACT_APP_SCHEDULER_APPOINTMENT_ENDPOINT: `https://appointment.prod.dcps.toyota.com/info/v1/customer/appointment/info`,
+          REACT_APP_SCHEDULER_MANAGE_APPOINTMENT_ENDPOINT: `https://appointment.prod.dcps.toyota.com/manage/v1/customer/appointment`,
+          REACT_APP_SCHEDULER_AMENITIES_ENDPOINT: `https://appointment.prod.dcps.toyota.com/info/v1/dealer/info`,
+          REACT_APP_SCHEDULER_DEALER_SEARCH_ENDPOINT: `https://appointment.prod.dcps.toyota.com/info/v1/dealer/lookup`,
+          REACT_APP_SEARCH_API_BASE: `/rest/lexus/search`,
+          REACT_APP_CARFAX_OAUTH_API_ENDPOINT: `https://oauth.orc.lexus.com/carfax`,
+          REACT_APP_SMS_ENDPOINT: `https://sms.orc.lexus.com/api/handraiser`,
+        };
+    </script>
+    
+</div>
+
+    
+<script src="/etc.clientlibs/lexus/clientlibs/lexus-react.min.4b160b8c4c6a28d0c18a911d986ba036.js"></script>
+
+
+
+
+    
+<script src="/etc.clientlibs/tmna-commons/clientlibs/clientlib-pkcelibv2.min.5bec02d494b6f5e9edd4ad501fb9f6b4.js"></script>
+
+
+
+<script>
+  (function(){
+    if (document.querySelector('#not-supported') || !/Trident\/|MSIE/.test(window.navigator.userAgent)) { return; }
+    var myDiv = document.createElement("div");
+    myDiv.innerHTML = '<div id="not-supported" style=" background: rgba(0, 0, 0, 0.5); position: fixed; top: 0; bottom: 0; left: 0; right: 0; z-index: 9999; "> <div style=" width: calc(100% - 40px); max-width: 600px; background: #fff; color: #000; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); box-sizing: border-box; padding: 25px; text-align: center; font-size: 18px; line-height: 1.2; height: 300px; display: flex; align-items: center; justify-content: center; " > <div> <div style="font-family: nobel-bold; margin-bottom: 5px;"> Internet Explorer is no longer supported on Lexus.com. </div><div> Please access this site using a different browser.<br/>We recommend: </div><div style="display: flex; justify-content: space-around; padding-top: 25px" > <a href="https://www.google.com/chrome/" ><img src="https://cdnjs.cloudflare.com/ajax/libs/browser-logos/69.0.4/chrome/chrome_64x64.png" alt="Chrome"/></a> <a href="https://www.mozilla.org/en-US/firefox/" ><img src="https://cdnjs.cloudflare.com/ajax/libs/browser-logos/69.0.4/firefox/firefox_64x64.png" alt="Firefox"/></a ><a href="https://www.microsoft.com/en-us/edge" ><img src="https://cdnjs.cloudflare.com/ajax/libs/browser-logos/69.0.4/edge/edge_64x64.png" alt="Edge"/></a > </div></div></div></div>';
+    document.body.appendChild(myDiv);
+  })();
+</script>
+
+    
+
+    
+
+    
+    
+    
+    
+    
+
+      
+
+    
+  </body>
+</html>
